@@ -1,0 +1,314 @@
+{
+  "total_samples": 8,
+  "cfg_success_count": 8,
+  "call_graph_success_count": 8,
+  "trace_success_count": 4,
+  "security_interceptions": 1,
+  "timeout_safeguards": 1,
+  "samples": [
+    {
+      "file": "conditional_loan.py",
+      "lines": 21,
+      "cfg": {
+        "success": true,
+        "latency_ms": 32.27,
+        "nodes": 20,
+        "edges": 23,
+        "decision_nodes": 4,
+        "loop_nodes": 0,
+        "source_mapped_nodes": 20,
+        "is_valid": true,
+        "warnings": 0,
+        "errors": 0
+      },
+      "call_graph": {
+        "success": true,
+        "latency_ms": 1.14,
+        "nodes": 1,
+        "edges": 0,
+        "is_valid": true
+      },
+      "tracer": {
+        "success": true,
+        "latency_ms": 165.73,
+        "total_steps": 11,
+        "terminated_normally": true,
+        "termination_reason": "completed",
+        "error_message": null,
+        "explained_events": 11,
+        "max_call_stack_depth": 2,
+        "mapped_active_cfg_nodes": 9
+      },
+      "security": {
+        "blocked_by_pre_scanner": false,
+        "message": ""
+      }
+    },
+    {
+      "file": "datastruct_linked_list.py",
+      "lines": 34,
+      "cfg": {
+        "success": true,
+        "latency_ms": 1.31,
+        "nodes": 8,
+        "edges": 7,
+        "decision_nodes": 0,
+        "loop_nodes": 0,
+        "source_mapped_nodes": 8,
+        "is_valid": true,
+        "warnings": 0,
+        "errors": 0
+      },
+      "call_graph": {
+        "success": true,
+        "latency_ms": 0.74,
+        "nodes": 3,
+        "edges": 0,
+        "is_valid": true
+      },
+      "tracer": {
+        "success": true,
+        "latency_ms": 230.09,
+        "total_steps": 4,
+        "terminated_normally": false,
+        "termination_reason": "exception",
+        "error_message": "NameError: __build_class__ not found",
+        "explained_events": 4,
+        "max_call_stack_depth": 1,
+        "mapped_active_cfg_nodes": 2
+      },
+      "security": {
+        "blocked_by_pre_scanner": false,
+        "message": ""
+      }
+    },
+    {
+      "file": "loop_collatz.py",
+      "lines": 16,
+      "cfg": {
+        "success": true,
+        "latency_ms": 1.84,
+        "nodes": 15,
+        "edges": 16,
+        "decision_nodes": 1,
+        "loop_nodes": 1,
+        "source_mapped_nodes": 15,
+        "is_valid": true,
+        "warnings": 0,
+        "errors": 0
+      },
+      "call_graph": {
+        "success": true,
+        "latency_ms": 0.45,
+        "nodes": 1,
+        "edges": 0,
+        "is_valid": true
+      },
+      "tracer": {
+        "success": true,
+        "latency_ms": 193.13,
+        "total_steps": 42,
+        "terminated_normally": true,
+        "termination_reason": "completed",
+        "error_message": null,
+        "explained_events": 42,
+        "max_call_stack_depth": 2,
+        "mapped_active_cfg_nodes": 14
+      },
+      "security": {
+        "blocked_by_pre_scanner": false,
+        "message": ""
+      }
+    },
+    {
+      "file": "oop_ecommerce.py",
+      "lines": 25,
+      "cfg": {
+        "success": true,
+        "latency_ms": 5.8,
+        "nodes": 10,
+        "edges": 9,
+        "decision_nodes": 0,
+        "loop_nodes": 0,
+        "source_mapped_nodes": 10,
+        "is_valid": true,
+        "warnings": 0,
+        "errors": 0
+      },
+      "call_graph": {
+        "success": true,
+        "latency_ms": 2.39,
+        "nodes": 3,
+        "edges": 0,
+        "is_valid": true
+      },
+      "tracer": {
+        "success": true,
+        "latency_ms": 212.35,
+        "total_steps": 4,
+        "terminated_normally": false,
+        "termination_reason": "exception",
+        "error_message": "NameError: __build_class__ not found",
+        "explained_events": 4,
+        "max_call_stack_depth": 1,
+        "mapped_active_cfg_nodes": 2
+      },
+      "security": {
+        "blocked_by_pre_scanner": false,
+        "message": ""
+      }
+    },
+    {
+      "file": "recursion_fibonacci.py",
+      "lines": 13,
+      "cfg": {
+        "success": true,
+        "latency_ms": 4.08,
+        "nodes": 14,
+        "edges": 15,
+        "decision_nodes": 2,
+        "loop_nodes": 0,
+        "source_mapped_nodes": 14,
+        "is_valid": true,
+        "warnings": 0,
+        "errors": 0
+      },
+      "call_graph": {
+        "success": true,
+        "latency_ms": 0.72,
+        "nodes": 1,
+        "edges": 1,
+        "is_valid": true
+      },
+      "tracer": {
+        "success": true,
+        "latency_ms": 222.88,
+        "total_steps": 55,
+        "terminated_normally": true,
+        "termination_reason": "completed",
+        "error_message": null,
+        "explained_events": 55,
+        "max_call_stack_depth": 5,
+        "mapped_active_cfg_nodes": 13
+      },
+      "security": {
+        "blocked_by_pre_scanner": false,
+        "message": ""
+      }
+    },
+    {
+      "file": "sandbox_security_test.py",
+      "lines": 9,
+      "cfg": {
+        "success": true,
+        "latency_ms": 1.87,
+        "nodes": 8,
+        "edges": 7,
+        "decision_nodes": 0,
+        "loop_nodes": 0,
+        "source_mapped_nodes": 8,
+        "is_valid": true,
+        "warnings": 0,
+        "errors": 0
+      },
+      "call_graph": {
+        "success": true,
+        "latency_ms": 0.87,
+        "nodes": 1,
+        "edges": 0,
+        "is_valid": true
+      },
+      "tracer": {
+        "success": true,
+        "latency_ms": 0.37,
+        "total_steps": 0,
+        "terminated_normally": false,
+        "termination_reason": "security_violation",
+        "error_message": "Security violation at line 2: Import of forbidden module 'os' is prohibited for security. ('os')",
+        "explained_events": 0,
+        "max_call_stack_depth": 0,
+        "mapped_active_cfg_nodes": 0
+      },
+      "security": {
+        "blocked_by_pre_scanner": true,
+        "message": "Security violation at line 2: Import of forbidden module 'os' is prohibited for security. ('os')"
+      }
+    },
+    {
+      "file": "sandbox_timeout_test.py",
+      "lines": 8,
+      "cfg": {
+        "success": true,
+        "latency_ms": 3.99,
+        "nodes": 9,
+        "edges": 9,
+        "decision_nodes": 0,
+        "loop_nodes": 1,
+        "source_mapped_nodes": 9,
+        "is_valid": true,
+        "warnings": 0,
+        "errors": 0
+      },
+      "call_graph": {
+        "success": true,
+        "latency_ms": 0.66,
+        "nodes": 1,
+        "edges": 0,
+        "is_valid": true
+      },
+      "tracer": {
+        "success": true,
+        "latency_ms": 210.09,
+        "total_steps": 100,
+        "terminated_normally": false,
+        "termination_reason": "max_steps_exceeded",
+        "error_message": null,
+        "explained_events": 100,
+        "max_call_stack_depth": 2,
+        "mapped_active_cfg_nodes": 8
+      },
+      "security": {
+        "blocked_by_pre_scanner": false,
+        "message": ""
+      }
+    },
+    {
+      "file": "sorting_bubble.py",
+      "lines": 20,
+      "cfg": {
+        "success": true,
+        "latency_ms": 2.69,
+        "nodes": 22,
+        "edges": 25,
+        "decision_nodes": 2,
+        "loop_nodes": 2,
+        "source_mapped_nodes": 22,
+        "is_valid": true,
+        "warnings": 0,
+        "errors": 0
+      },
+      "call_graph": {
+        "success": true,
+        "latency_ms": 0.6,
+        "nodes": 1,
+        "edges": 0,
+        "is_valid": true
+      },
+      "tracer": {
+        "success": true,
+        "latency_ms": 223.79,
+        "total_steps": 62,
+        "terminated_normally": true,
+        "termination_reason": "completed",
+        "error_message": null,
+        "explained_events": 62,
+        "max_call_stack_depth": 2,
+        "mapped_active_cfg_nodes": 21
+      },
+      "security": {
+        "blocked_by_pre_scanner": false,
+        "message": ""
+      }
+    }
+  ]
+}

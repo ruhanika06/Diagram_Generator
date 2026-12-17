@@ -1,0 +1,132 @@
+{
+  "latency": {
+    "e2e_generation": {
+      "total_queries": 136,
+      "mean_ms": 5.68,
+      "std_ms": 3.16,
+      "min_ms": 2.51,
+      "max_ms": 20.23,
+      "p50_ms": 4.53,
+      "p90_ms": 10.07,
+      "p99_ms": 17.32,
+      "per_family_mean_ms": {
+        "flowchart": 6.76,
+        "architecture": 4.96,
+        "concept_map": 7.3,
+        "er_diagram": 4.83,
+        "sequence_diagram": 6.35,
+        "network_topology": 5.05,
+        "dependency_graph": 4.72
+      }
+    },
+    "subsystems": {
+      "classifier_inference_ms": 0.888,
+      "ast_cfg_generation_ms": 0.313,
+      "subprocess_tracer_ms": 183.84
+    }
+  },
+  "robustness": {
+    "text_inputs": [
+      {
+        "case_name": "Empty String",
+        "input_preview": "",
+        "expected_behavior": "rejected_length",
+        "passed": true,
+        "details": "Correctly rejected with ValueError: Input text cannot be empty or pure whitespace."
+      },
+      {
+        "case_name": "Whitespace Only",
+        "input_preview": "   \t\n   ",
+        "expected_behavior": "rejected_length",
+        "passed": true,
+        "details": "Correctly rejected with ValueError: Input text cannot be empty or pure whitespace."
+      },
+      {
+        "case_name": "Too Short (< 5 chars)",
+        "input_preview": "flow",
+        "expected_behavior": "rejected_length",
+        "passed": true,
+        "details": "Correctly rejected with ValueError: Input text is too short (4 chars). Minimum length is 5 chara"
+      },
+      {
+        "case_name": "Punctuation Only",
+        "input_preview": "??? !!! ....",
+        "expected_behavior": "rejected_length_or_words",
+        "passed": false,
+        "details": "Failed: Expected ValueError for short/empty text but none raised."
+      },
+      {
+        "case_name": "Very Long Text (> 10,000 chars)",
+        "input_preview": "A system with React frontend and FastAPI backend. A system w...",
+        "expected_behavior": "rejected_max_length",
+        "passed": true,
+        "details": "Correctly rejected length ceiling: Input text exceeds maximum allowed length (14999 > 10000 cha"
+      },
+      {
+        "case_name": "Ambiguous Mixed Keywords",
+        "input_preview": "Build a microservice architecture where user logs in, if pas...",
+        "expected_behavior": "handled_with_warning",
+        "passed": true,
+        "details": "Generated graph with 4 nodes, warnings: []"
+      },
+      {
+        "case_name": "Out-of-Distribution Quantum",
+        "input_preview": "Quantum entanglement protocol: Alice creates Bell state and ...",
+        "expected_behavior": "handled_low_confidence",
+        "passed": true,
+        "details": "Generated graph with 1 nodes, warnings: ['W_SINGLE_ENTITY', 'W_RELATION_EXTRACTION']"
+      },
+      {
+        "case_name": "Special Characters & Unicode",
+        "input_preview": "Microservice architecture with \u00fcber-cache and node\u2192backend \u2605...",
+        "expected_behavior": "handled_cleanly",
+        "passed": true,
+        "details": "Generated graph with 3 nodes, warnings: []"
+      }
+    ],
+    "code_inputs": [
+      {
+        "case_name": "Python Syntax Error",
+        "expected_behavior": "handled_syntax_error",
+        "passed": true,
+        "details": "Caught syntax error cleanly: SyntaxError at line 1: '(' was never closed"
+      },
+      {
+        "case_name": "Banned Module import os",
+        "expected_behavior": "intercepted_security",
+        "passed": true,
+        "details": "Pre-scanner blocked security violation: Security violation at line 1: Import of forbidden module 'os"
+      },
+      {
+        "case_name": "Banned Module import subprocess",
+        "expected_behavior": "intercepted_security",
+        "passed": true,
+        "details": "Pre-scanner blocked security violation: Security violation at line 1: Import of forbidden module 'su"
+      },
+      {
+        "case_name": "Restricted Builtin eval",
+        "expected_behavior": "intercepted_security",
+        "passed": true,
+        "details": "Pre-scanner blocked security violation: Security violation at line 1: Call to restricted built-in fu"
+      },
+      {
+        "case_name": "Restricted Builtin open",
+        "expected_behavior": "intercepted_security",
+        "passed": true,
+        "details": "Pre-scanner blocked security violation: Security violation at line 1: Call to restricted built-in fu"
+      },
+      {
+        "case_name": "Dunder Subclasses Traversal",
+        "expected_behavior": "intercepted_security",
+        "passed": true,
+        "details": "Pre-scanner blocked security violation: Security violation at line 1: Access or invocation of intern"
+      },
+      {
+        "case_name": "Infinite Loop runaway",
+        "expected_behavior": "capped_max_steps",
+        "passed": true,
+        "details": "Arrested infinite loop via max_steps_exceeded at step 50"
+      }
+    ]
+  }
+}
